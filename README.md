@@ -9,6 +9,7 @@
 | 进入陌生行业帮人做产品 | [陌生领域 SOP](sop/陌生领域.md) |
 | 制作视频 | [视频目录](workflows/video/README.md) |
 | 协调多个智能体 | [多智能体目录](workflows/multi-agent/README.md) |
+| 按计划训练 | [健身训练](fitness/README.md) |
 | 留下项目执行证据 | [执行记录模板](records/模板.md) |
 | 查看已提炼的经验 | [历史](history/README.md) |
 
